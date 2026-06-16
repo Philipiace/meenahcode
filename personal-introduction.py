@@ -1,0 +1,5 @@
+print("Name: Ugwu Philip Onyekachukwu")
+print("School: University of Nigeria, Nsukka")
+print("Department: Computer Science with Statistics")
+print(" ")
+print("Reason: I am interested in this course because I want to enhance my knowledge and skills in programming. I believe that this course will provide me with the necessary tools and techniques to excel in my field of study and future career.")
